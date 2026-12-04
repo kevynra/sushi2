@@ -1,0 +1,24 @@
+YŪGŌ SUSHI · SITIO WEB (estático, sin frameworks)
+=================================================
+ARCHIVOS
+  index.html     -> estructura y textos fijos de la página
+  css/style.css  -> todo el diseño
+  js/data.js     -> AQUÍ EDITAS: carta, precios, agotados, horario, Nequi,
+                    domicilio, pedido mínimo, chef, reseñas y preguntas frecuentes
+  js/app.js      -> lógica (carta, carrito, WhatsApp). Normalmente no se toca
+  assets/        -> fotos. Para cambiar una foto, reemplaza el archivo con el MISMO nombre
+  og-image.jpg, robots.txt, sitemap.xml, vercel.json, íconos
+
+PUBLICAR: sube la carpeta completa a Vercel (o arrástrala a netlify.com/drop).
+
+LO QUE FALTA COMPLETAR (busca "COMPLETAR" en los archivos)
+  1. Dominio: cambia TU-DOMINIO.com en index.html, robots.txt y sitemap.xml
+  2. Horario real (js/data.js) y el mismo en index.html (JSON-LD)
+  3. Nequi: número y QR (js/data.js y assets/nequi-qr.png)
+  4. Domicilio: costo, zonas y pedido mínimo (js/data.js > pedido)
+  5. Precio del Maki Ebi Tako Acevichado ($33.000 aquí; el afiche decía $3.000)
+  6. Foto y texto del chef (js/data.js > chef)
+  7. Reseñas reales de Google (js/data.js > resenas). Si están vacías no se muestran
+  8. Respuestas de las preguntas frecuentes (zona, tiempos, mínimo)
+  9. Enlace directo para "Ver reseñas" (config.googleReview)
+ 10. Fotos originales de los platos (mismo nombre de archivo)

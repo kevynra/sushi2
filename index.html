@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Yūgō Sushi · Fusión japonesa en Cali</title>
+<meta name="description" content="Sushi de fusión japonesa del chef Samir Abdala en Cali. Makis con arroz de remolacha, entradas y platos. Pide por domicilio, recoge o come en el local.">
+<!-- COMPLETAR: reemplaza TU-DOMINIO.com por tu dominio real en TODAS las líneas de abajo (canonical, og:url, og:image, twitter:image y JSON-LD) -->
+<link rel="canonical" href="https://TU-DOMINIO.com/">
+<meta property="og:type" content="restaurant.restaurant">
+<meta property="og:locale" content="es_CO">
+<meta property="og:site_name" content="Yūgō Sushi">
+<meta property="og:title" content="Yūgō Sushi · Fusión japonesa en Cali">
+<meta property="og:description" content="Dos cocinas en un mismo maki. Pide por domicilio o recoge en el local. Calificación 4,9 ★ en Google.">
+<meta property="og:url" content="https://TU-DOMINIO.com/">
+<meta property="og:image" content="https://TU-DOMINIO.com/og-image.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Maki de langostino y aguacate de Yūgō Sushi">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Yūgō Sushi · Fusión japonesa en Cali">
+<meta name="twitter:description" content="Dos cocinas en un mismo maki. Pide por domicilio o recoge en el local.">
+<meta name="twitter:image" content="https://TU-DOMINIO.com/og-image.jpg">
+<!-- COMPLETAR: el horario de abajo es de ejemplo (16:30–22:00 todos los días); debe coincidir con "horario" en js/data.js -->
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Restaurant",
+  "name":"Yūgō Sushi",
+  "description":"Sushi de fusión japonesa del chef Samir Abdala en Cali.",
+  "url":"https://TU-DOMINIO.com/",
+  "image":"https://TU-DOMINIO.com/og-image.jpg",
+  "logo":"https://TU-DOMINIO.com/icon-512.png",
+  "telephone":"+57 321 615 0844",
+  "servesCuisine":["Japonesa","Fusión","Sushi"],
+  "priceRange":"$$",
+  "address":{"@type":"PostalAddress","streetAddress":"Cra. 26s #72x1-10, Morroquín I","addressLocality":"Cali","addressRegion":"Valle del Cauca","addressCountry":"CO"},
+  "geo":{"@type":"GeoCoordinates","latitude":3.4256983,"longitude":-76.4851615},
+  "sameAs":["https://www.instagram.com/sushi_yugo/"],
+  "hasMenu":"https://TU-DOMINIO.com/#carta",
+  "acceptsReservations":false,
+  "aggregateRating":{"@type":"AggregateRating","ratingValue":"4.9","reviewCount":"86","bestRating":"5"},
+  "openingHoursSpecification":[
+    {"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"16:30","closes":"22:00"}
+  ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
+<link rel="icon" href="favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png"><link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#171214">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="stylesheet" href="css/style.css">
+<link rel="preload" as="image" href="assets/hero.webp" type="image/webp">
+</head>
+<body>
+<a class="skip" href="#carta">Saltar a la carta</a>
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<header class="hd" id="hd">
+  <a class="brand" href="#inicio" aria-label="Yūgō Sushi, inicio"><img src="assets/logo.png" alt="" width="46" height="46"><span class="brand-t">Yūgō <b>Sushi</b></span></a>
+  <nav class="nav" aria-label="Principal"><a href="#carta">Carta</a><a href="#chef">El chef</a><a href="#como">Cómo pedir</a><a href="#preguntas">Preguntas</a><a href="#ubicacion">Ubicación</a></nav>
+  <div class="hd-r">
+    <span class="status" id="status" role="status"><i></i><span>…</span></span>
+    <button class="cart-btn" id="cartBtn" type="button" aria-label="Abrir mi pedido">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+      <span class="cart-lbl">Mi pedido</span><span class="cart-n" id="cartN">0</span></button>
+  </div>
+</header>
+
+<main id="inicio">
+<section class="hero" id="hero">
+  <div class="hero-bg" aria-hidden="true"><span class="waves"></span></div>
+  <div class="wrap hero-in">
+    <div class="hero-copy">
+      <p class="kicker anim" style="--i:0"><span>★ <span data-rating></span> en Google</span><span>Morroquín I · Cali</span></p>
+      <h1 class="anim" style="--i:1"><span class="h-line">Dos cocinas</span><span class="h-line">en un mismo</span><span class="h-line h-big"><em>maki</em>.</span></h1>
+      <p class="lead anim" style="--i:2">Sushi de fusión japonesa del chef Samir Abdala. Arroz de remolacha, salsas de la casa y cada plato hecho al momento.</p>
+      <div class="hero-cta anim" style="--i:3"><a class="btn btn-g" href="#carta">Pedir ahora<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn btn-o" id="heroWa" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><use href="#i-wa"/></svg>Escríbenos</a></div>
+      <ul class="pills anim" style="--i:4"><li>Domicilio</li><li>Para llevar</li><li>En el local</li><li>Nequi y efectivo</li></ul>
+    </div>
+    <div class="hero-art" id="heroArt">
+      <div class="ring" aria-hidden="true"><svg viewBox="0 0 400 400"><defs><path id="circ" d="M200,200 m-172,0 a172,172 0 1,1 344,0 a172,172 0 1,1 -344,0"/></defs><text><textPath href="#circ">MAKIS ✦ ENTRADAS ✦ PLATOS ✦ FUSIÓN JAPONESA ✦ HECHO AL MOMENTO ✦ </textPath></text></svg></div>
+      <div class="plate"><img src="assets/hero.webp" alt="Maki de arroz de remolacha con salsa cremosa y ajonjolí negro" width="780" height="780" fetchpriority="high"></div>
+      <div class="float f1" data-depth="26" aria-hidden="true"><svg viewBox="0 0 80 80"><use href="#i-beet"/></svg></div>
+      <div class="float f2" data-depth="-20" aria-hidden="true"><svg viewBox="0 0 80 80"><use href="#i-avo"/></svg></div>
+      <div class="float f3" data-depth="32" aria-hidden="true"><svg viewBox="0 0 80 80"><use href="#i-sesame"/></svg></div>
+      <div class="badge" aria-hidden="true"><small>desde</small><b id="desde">$0</b><small>en la carta</small></div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="mq-track" id="mq"></div></div>
+
+<section class="menu" id="carta"><div class="wrap">
+  <header class="sec-h reveal"><p class="eyebrow">La carta</p><h2>Elige, agrega y <em>listo</em>.</h2><p class="sec-p">Precios en pesos colombianos. Tu pedido se arma aquí y se envía directo a nuestro WhatsApp.</p></header>
+  <div class="menu-bar" id="menuBar">
+    <div class="tabs-wrap"><div class="tabs" id="tabs" role="group" aria-label="Categorías de la carta"><span class="tab-ind" id="tabInd" aria-hidden="true"></span></div></div>
+    <label class="search"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></svg><input id="q" type="search" placeholder="Buscar: salmón, pollo, ceviche…" autocomplete="off" aria-label="Buscar en la carta"></label>
+  </div>
+  <div id="grid" aria-live="polite"></div>
+  <p class="empty" id="empty" hidden>No encontramos eso. Escríbenos por WhatsApp y lo conversamos.</p>
+</div></section>
+
+<section class="feat" id="destacado"><div class="wrap feat-grid">
+  <div class="feat-img reveal"><img src="assets/mano.webp" alt="Una mano toma un maki recién armado de una bandeja" loading="lazy" width="780" height="780"><div class="seal" aria-hidden="true"><span>融合</span></div></div>
+  <div class="feat-copy">
+    <p class="eyebrow reveal">Hecho al momento</p>
+    <h2 class="reveal">Arroz de <em>remolacha</em>, salsa de ajonjolí.</h2>
+    <p class="sec-p reveal">Cada maki se arma y se corona al pedirlo: color, textura crocante y un toque cremoso. Así se ve (y se prueba) un bocado, dos cocinas.</p>
+    <div class="feat-card reveal" id="featCard"></div>
+  </div>
+</div></section>
+
+<section class="chef" id="chef"><div class="wrap chef-grid">
+  <div class="chef-ph reveal" id="chefPh"></div>
+  <div class="chef-copy"><p class="eyebrow reveal">El chef</p><h2 class="reveal" id="chefH"></h2><div id="chefTxt" class="reveal"></div></div>
+</div></section>
+
+<section class="gallery" aria-label="Galería"><div class="gal-track" id="gal">
+  <figure><img src="assets/bento.webp" alt="Bandeja de makis con ajonjolí negro" loading="lazy"></figure>
+  <figure><img src="assets/ebi.jpg" alt="Ebi mozzarella furay" loading="lazy"></figure>
+  <figure><img src="assets/maguro.jpg" alt="Maki Maguro Oriental" loading="lazy"></figure>
+  <figure><img src="assets/bento2.webp" alt="Makis con salsa cremosa sobre arroz de remolacha" loading="lazy"></figure>
+  <figure><img src="assets/ceviche.jpg" alt="Maki Ceviche" loading="lazy"></figure>
+  <figure><img src="assets/chaufa.jpg" alt="Arroz chaufa" loading="lazy"></figure>
+</div></section>
+
+<section class="how" id="como"><div class="wrap">
+  <header class="sec-h center reveal"><p class="eyebrow eyebrow-g">Cómo pedir</p><h2>Tres pasos. <em>Sin apps.</em></h2></header>
+  <ol class="steps">
+    <li class="step reveal"><span class="step-n">1</span><h3>Elige</h3><p>Agrega tus makis, entradas y platos desde la carta.</p></li>
+    <li class="step reveal"><span class="step-n">2</span><h3>Envía por WhatsApp</h3><p>Pones tu dirección y forma de pago; el mensaje sale armado.</p></li>
+    <li class="step reveal"><span class="step-n">3</span><h3>Recibe o recoge</h3><p>Confirmamos el tiempo y el valor del domicilio, y a disfrutar.</p></li>
+  </ol>
+</div></section>
+
+<section class="proof" id="resenas"><div class="wrap">
+  <div class="proof-top">
+    <div class="score reveal"><b data-rating></b><div class="stars" aria-hidden="true">★★★★★</div><p><span data-nres></span> reseñas en Google</p></div>
+    <div class="proof-cta reveal"><h2>Lo dicen quienes ya <em>probaron</em>.</h2><a class="btn btn-o" id="reviewLink" href="#" target="_blank" rel="noopener">Ver reseñas en Google</a></div>
+  </div>
+  <div class="rev-grid" id="revGrid"></div>
+</div></section>
+
+<section class="faq" id="preguntas"><div class="wrap faq-in">
+  <header class="sec-h reveal"><p class="eyebrow">Preguntas frecuentes</p><h2>Lo que nos <em>preguntan</em>.</h2></header>
+  <div class="acc" id="acc"></div>
+</div></section>
+
+<section class="visit" id="ubicacion"><div class="wrap visit-grid">
+  <div class="visit-info">
+    <header class="sec-h reveal"><p class="eyebrow">Ubicación</p><h2>Ven a <em>vernos</em>.</h2></header>
+    <ul class="info">
+      <li class="reveal"><b>Dirección</b><p id="iAddr"></p></li>
+      <li class="reveal"><b>Horario</b><div class="ab" id="est2"></div><ul class="hl" id="hl"></ul></li>
+      <li class="reveal"><b>WhatsApp</b><p><a id="iWa" href="#" target="_blank" rel="noopener"></a></p></li>
+      <li class="reveal"><b>Instagram</b><p><a id="iIg" href="#" target="_blank" rel="noopener"></a></p></li>
+      <li class="reveal"><b>Pagos</b><p>Nequi y efectivo</p></li>
+    </ul>
+    <div class="visit-cta reveal"><a class="btn btn-g" id="dirLink" href="#" target="_blank" rel="noopener">Cómo llegar</a><a class="btn btn-o" id="mapsLink" href="#" target="_blank" rel="noopener">Abrir en Google Maps</a></div>
+  </div>
+  <div class="map-card reveal"><iframe id="map" title="Mapa de Yūgō Sushi" referrerpolicy="no-referrer-when-downgrade" hidden></iframe>
+    <div class="map-gate" id="mapGate"><p>El mapa lo carga Google y puede usar cookies.</p><button class="btn btn-g" id="mapBtn" type="button">Cargar mapa</button></div></div>
+</div></section>
+</main>
+
+<footer class="ft"><div class="wrap ft-in">
+  <div class="ft-brand"><img src="assets/logo.png" alt="" width="56" height="56"><div><b>Yūgō Sushi</b><p>Comida fusión japonesa · Cali</p></div></div>
+  <div class="ft-links"><a href="#carta">Carta</a><a href="#chef">El chef</a><a href="#como">Cómo pedir</a><a href="#preguntas">Preguntas</a><button type="button" class="lk" data-dlg="terminos">Términos</button><button type="button" class="lk" data-dlg="cookies">Cookies</button></div>
+</div><p class="ft-c">© <span id="yr"></span> Yūgō Sushi · Morroquín I, Cali, Colombia</p></footer>
+
+<a class="wa-fab" id="waFab" href="#" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp"><svg viewBox="0 0 24 24" width="30" height="30" fill="#fff" aria-hidden="true"><use href="#i-wa"/></svg></a>
+<button class="cart-bar" id="cartBar" type="button" aria-label="Ver mi pedido" hidden><span class="cb-l"><b id="cbN">0</b> productos</span><span class="cb-m">Ver mi pedido</span><span class="cb-r" id="cbT">$0</span></button>
+<div class="toasts" id="toasts" role="status" aria-live="polite"></div>
+
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="dTitle" aria-hidden="true" tabindex="-1">
+  <div class="grab" id="grab" aria-hidden="true"><i></i></div>
+  <header class="d-h"><h2 id="dTitle">Mi pedido</h2><button class="icon-btn" id="dClose" type="button" aria-label="Cerrar pedido"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></header>
+  <div class="d-body" id="dBody">
+    <div class="d-empty" id="dEmpty"><p><b>Tu pedido está vacío</b></p><p>Agrega algo rico de la carta.</p><button class="btn btn-g btn-sm" id="dGoMenu" type="button">Ver la carta</button></div>
+    <ul class="lines" id="lines"></ul>
+    <div class="combina" id="combina" hidden></div>
+    <form class="chk" id="chk" novalidate autocomplete="on">
+      <fieldset class="mode"><legend>¿Cómo lo recibes?</legend><div class="mode-g">
+        <label><input type="radio" name="tipo" value="Domicilio" checked><span>Domicilio</span></label>
+        <label><input type="radio" name="tipo" value="Recoger en el local"><span>Recoger</span></label>
+        <label><input type="radio" name="tipo" value="Comer en el local"><span>Comer aquí</span></label></div></fieldset>
+      <div class="f"><label for="fName">Nombre</label><input id="fName" name="nombre" required autocomplete="name" placeholder="Tu nombre"></div>
+      <div class="f"><label for="fTel">Celular</label><input id="fTel" name="tel" required inputmode="tel" autocomplete="tel" placeholder="300 000 0000"></div>
+      <div class="f" id="fDirW"><label for="fDir">Dirección y barrio</label><input id="fDir" name="dir" autocomplete="street-address" placeholder="Barrio, calle o carrera, apto…"></div>
+      <div class="f" id="fPersW" hidden><label for="fPers">¿Cuántas personas son?</label><input id="fPers" name="pers" type="number" min="1" max="30" inputmode="numeric" placeholder="2"></div>
+      <p class="hint" id="nd"></p>
+      <div class="f"><label for="fNota">Notas (opcional)</label><textarea id="fNota" name="nota" rows="2" placeholder="Sin wasabi, alergias, cuántos palitos…"></textarea></div>
+      <fieldset class="mode"><legend>¿Cómo pagas?</legend><div class="mode-g two">
+        <label><input type="radio" name="pago" value="Nequi" checked><span>Nequi</span></label>
+        <label><input type="radio" name="pago" value="Efectivo"><span>Efectivo</span></label></div></fieldset>
+      <div class="f" id="fCambioW" hidden><label for="fCambio">¿Con cuánto pagas? (para el cambio)</label><input id="fCambio" name="cambio" inputmode="numeric" placeholder="Ej. 50000"></div>
+      <div class="nequi" id="nequiBox"></div>
+      <label class="acp"><input type="checkbox" id="acp" required><span>Acepto los <button type="button" class="lk" data-dlg="terminos">términos y condiciones</button></span></label>
+      <p class="err" id="err" role="alert" hidden></p>
+    </form>
+  </div>
+  <footer class="d-f" id="dFoot">
+    <div class="closed-note" id="closedNote" hidden></div>
+    <div class="tot-rows"><div><span>Subtotal</span><b id="dSub">$0</b></div><div id="rowDom" hidden><span>Domicilio</span><b id="dDom"></b></div><div class="tot-big"><span>Total</span><b id="dTot">$0</b></div></div>
+    <p class="hint" id="dMin" hidden></p>
+    <button class="btn btn-wa btn-lg" id="send" type="submit" form="chk"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><use href="#i-wa"/></svg><span>Enviar pedido por WhatsApp</span></button>
+    <button class="link-btn" id="clear" type="button">Vaciar pedido</button>
+  </footer>
+</aside>
+
+<div class="ck" id="ck" role="region" aria-label="Cookies" hidden><p>Usamos solo lo necesario para que la página funcione. El mapa de Google puede usar cookies; si prefieres, no lo cargamos. <button class="lk" data-dlg="cookies">Más información</button></p><div><button class="btn btn-o btn-sm" id="ckn" type="button">Solo necesarias</button><button class="btn btn-g btn-sm" id="cka" type="button">Aceptar todo</button></div></div>
+
+<dialog class="dlg" id="terminos"><article><h2>Términos y condiciones</h2><p class="nota">Última actualización: 4 de diciembre de 2026</p>
+<h3>1. Pedidos</h3><p>Los pedidos se envían por WhatsApp a Yūgō Sushi. Quedan confirmados solo cuando te respondemos y aceptamos tu pedido.</p>
+<h3>2. Precios</h3><p>Los precios están en pesos colombianos (COP) y pueden cambiar sin previo aviso. Vale el precio que te confirmemos al aceptar tu pedido. Las fotos son de referencia.</p>
+<h3>3. Domicilios</h3><p>El valor y el tiempo estimado del domicilio se confirman por WhatsApp según tu dirección. La cobertura es limitada.</p>
+<h3>4. Recoger y comer en el local</h3><p>Dependen del horario publicado en esta página y de la disponibilidad del local.</p>
+<h3>5. Pagos</h3><p>Puedes pagar con Nequi o en efectivo. Con Nequi te enviamos el número y confirmamos con el comprobante. En efectivo pagas al recibir o en el local; indica con cuánto pagas para llevar el cambio.</p>
+<h3>6. Cambios y cancelaciones</h3><p>Escríbenos lo antes posible por WhatsApp. Si ya empezamos a preparar tu pedido, puede que no sea posible cambiarlo o cancelarlo.</p>
+<h3>7. Alergias</h3><p>Nuestros platos pueden contener pescado, mariscos, gluten, soya, ajonjolí, frutos secos y lácteos. Si tienes alguna alergia, avísanos en las notas del pedido o por WhatsApp antes de confirmar.</p>
+<h3>8. Datos personales</h3><p>Tu nombre, celular y dirección se usan solo para atender tu pedido, conforme a la Ley 1581 de 2012. Esta página no los guarda: viajan en el mensaje de WhatsApp, que tiene sus propias políticas.</p>
+<h3>9. Cambios a estos términos</h3><p>Podemos actualizarlos cuando sea necesario. Siempre verás aquí la versión vigente.</p>
+<h3>Contacto</h3><p>WhatsApp 321 615 0844 · Instagram @sushi_yugo</p>
+<button class="btn" data-cerrar>Entendido</button></article></dialog>
+<dialog class="dlg" id="cookies"><article><h2>Política de cookies</h2><p class="nota">Última actualización: 4 de diciembre de 2026</p>
+<h3>¿Qué son?</h3><p>Son pequeños datos que el navegador guarda cuando visitas una página.</p>
+<h3>¿Qué usa esta página?</h3><p>No usamos cookies de publicidad ni de seguimiento propias. Guardamos en tu navegador solo tu elección sobre cookies, para no preguntarte cada vez.</p>
+<h3>Servicios de Google</h3><p>El mapa de Google Maps y las tipografías de Google Fonts los carga Google, que puede usar cookies o registrar tu dirección IP. Si eliges “Solo necesarias”, el mapa no se carga hasta que tú lo pidas.</p>
+<h3>Enlaces externos</h3><p>WhatsApp, Instagram y Google Maps tienen sus propias políticas.</p>
+<h3>Cambiar tu elección</h3><p>Borra los datos del sitio en tu navegador y volverás a ver el aviso.</p>
+<button class="btn" data-cerrar>Entendido</button></article></dialog>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-wa" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.4 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.2 1.4 2.5 1.5.3.2.5.1.7-.1l.8-1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.8-.1 1.4z"/></symbol>
+<symbol id="i-beet" viewBox="0 0 80 80"><circle cx="40" cy="40" r="33" fill="#8f1d4c"/><circle cx="40" cy="40" r="26" fill="none" stroke="#e0457b" stroke-width="3"/><circle cx="40" cy="40" r="17" fill="none" stroke="#e0457b" stroke-width="3" opacity=".75"/><circle cx="40" cy="40" r="8" fill="none" stroke="#f08ab0" stroke-width="3" opacity=".6"/></symbol>
+<symbol id="i-avo" viewBox="0 0 80 80"><path d="M40 6c14 0 22 16 22 34 0 17-9 34-22 34S18 57 18 40C18 22 26 6 40 6z" fill="#3f6b2c"/><path d="M40 13c10 0 16 12 16 27 0 14-7 28-16 28s-16-14-16-28c0-15 6-27 16-27z" fill="#c9d77a"/><circle cx="40" cy="48" r="10" fill="#7a4a2b"/></symbol>
+<symbol id="i-sesame" viewBox="0 0 80 80"><g fill="#1b1410" stroke="#d6b26a" stroke-width="1.5"><ellipse cx="22" cy="26" rx="7" ry="4" transform="rotate(-30 22 26)"/><ellipse cx="50" cy="20" rx="7" ry="4" transform="rotate(20 50 20)"/><ellipse cx="58" cy="48" rx="7" ry="4" transform="rotate(-50 58 48)"/><ellipse cx="30" cy="54" rx="7" ry="4" transform="rotate(35 30 54)"/><ellipse cx="42" cy="38" rx="7" ry="4" transform="rotate(-10 42 38)"/></g></symbol>
+</defs></svg>
+
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
